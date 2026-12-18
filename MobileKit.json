@@ -1,0 +1,1240 @@
+{
+  "name": "Colors",
+  "modes": {
+    "1:0": "Dark Theme"
+  },
+  "variables": [
+    {
+      "name": "background/base",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0,
+            "g": 0,
+            "b": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "background/surface",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.05882352963089943,
+            "g": 0.05882352963089943,
+            "b": 0.05882352963089943
+          }
+        }
+      }
+    },
+    {
+      "name": "background/secondary_03",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.029999999329447746,
+            "r": 0.9803921580314636,
+            "g": 0.9803921580314636,
+            "b": 0.9803921580314636
+          }
+        }
+      }
+    },
+    {
+      "name": "background/tertiary_05",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.05000000074505806,
+            "r": 0.9803921580314636,
+            "g": 0.9803921580314636,
+            "b": 0.9803921580314636
+          }
+        }
+      }
+    },
+    {
+      "name": "background/quaternary_10",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.10000000149011612,
+            "r": 0.9803921580314636,
+            "g": 0.9803921580314636,
+            "b": 0.9803921580314636
+          }
+        }
+      }
+    },
+    {
+      "name": "background/quinary_20",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.20000000298023224,
+            "r": 0.9803921580314636,
+            "g": 0.9803921580314636,
+            "b": 0.9803921580314636
+          }
+        }
+      }
+    },
+    {
+      "name": "background/senary_30",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.30000001192092896,
+            "r": 0.9803921580314636,
+            "g": 0.9803921580314636,
+            "b": 0.9803921580314636
+          }
+        }
+      }
+    },
+    {
+      "name": "text/base",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 1,
+            "g": 1,
+            "b": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "text/secondary_50",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.5,
+            "r": 0.9803921580314636,
+            "g": 0.9803921580314636,
+            "b": 0.9803921580314636
+          }
+        }
+      }
+    },
+    {
+      "name": "text/tertiary_30",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.30000001192092896,
+            "r": 0.9803921580314636,
+            "g": 0.9803921580314636,
+            "b": 0.9803921580314636
+          }
+        }
+      }
+    },
+    {
+      "name": "text/accent_primary",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.16862745583057404,
+            "g": 0.49803921580314636,
+            "b": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "text/accent_brand",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.9019607901573181,
+            "g": 0,
+            "b": 0.13333334028720856
+          }
+        }
+      }
+    },
+    {
+      "name": "text/black",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0,
+            "g": 0,
+            "b": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "controls/default",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 1,
+            "g": 1,
+            "b": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "controls/secondary_05",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.05000000074505806,
+            "r": 0.9803921580314636,
+            "g": 0.9803921580314636,
+            "b": 0.9803921580314636
+          }
+        }
+      }
+    },
+    {
+      "name": "controls/disabled_03",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.029999999329447746,
+            "r": 0.9803921580314636,
+            "g": 0.9803921580314636,
+            "b": 0.9803921580314636
+          }
+        }
+      }
+    },
+    {
+      "name": "controls/accent_primary",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.16862745583057404,
+            "g": 0.49803921580314636,
+            "b": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "controls/accent_brand",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.9019607901573181,
+            "g": 0,
+            "b": 0.13333334028720856
+          }
+        }
+      }
+    },
+    {
+      "name": "borders/default_03",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.029999999329447746,
+            "r": 0.9803921580314636,
+            "g": 0.9803921580314636,
+            "b": 0.9803921580314636
+          }
+        }
+      }
+    },
+    {
+      "name": "borders/secondary_10",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.10000000149011612,
+            "r": 0.9803921580314636,
+            "g": 0.9803921580314636,
+            "b": 0.9803921580314636
+          }
+        }
+      }
+    },
+    {
+      "name": "borders/tertiary_05",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.05000000074505806,
+            "r": 0.9803921580314636,
+            "g": 0.9803921580314636,
+            "b": 0.9803921580314636
+          }
+        }
+      }
+    },
+    {
+      "name": "borders/active",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.5,
+            "r": 0.9803921580314636,
+            "g": 0.9803921580314636,
+            "b": 0.9803921580314636
+          }
+        }
+      }
+    },
+    {
+      "name": "borders/accent_primary",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.16862745583057404,
+            "g": 0.49803921580314636,
+            "b": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "borders/accent_brand",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.9019607901573181,
+            "g": 0,
+            "b": 0.13333334028720856
+          }
+        }
+      }
+    },
+    {
+      "name": "semantic/danger/base",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.9843137264251709,
+            "g": 0.1725490242242813,
+            "b": 0.21176470816135406
+          }
+        }
+      }
+    },
+    {
+      "name": "semantic/danger/secondary_25",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.25,
+            "r": 0.9843137264251709,
+            "g": 0.1725490242242813,
+            "b": 0.21176470816135406
+          }
+        }
+      }
+    },
+    {
+      "name": "semantic/danger/tertiary_10",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.10000000149011612,
+            "r": 0.9843137264251709,
+            "g": 0.1725490242242813,
+            "b": 0.21176470816135406
+          }
+        }
+      }
+    },
+    {
+      "name": "semantic/success/base",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0,
+            "g": 0.7568627595901489,
+            "b": 0.4156862795352936
+          }
+        }
+      }
+    },
+    {
+      "name": "semantic/success/secondary_25",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.25,
+            "r": 0,
+            "g": 0.7568627595901489,
+            "b": 0.4156862795352936
+          }
+        }
+      }
+    },
+    {
+      "name": "semantic/success/tertiary__10",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.10000000149011612,
+            "r": 0,
+            "g": 0.7568627595901489,
+            "b": 0.4156862795352936
+          }
+        }
+      }
+    },
+    {
+      "name": "semantic/warning/base",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.9372549057006836,
+            "g": 0.6941176652908325,
+            "b": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "semantic/warning/secondary_25",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.25,
+            "r": 0.9372549057006836,
+            "g": 0.6941176652908325,
+            "b": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "semantic/warning/tertiary_10",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.10000000149011612,
+            "r": 0.9372549057006836,
+            "g": 0.6941176652908325,
+            "b": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "semantic/info/base",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.16862745583057404,
+            "g": 0.49803921580314636,
+            "b": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "semantic/info/secondary_25",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.25,
+            "r": 0.16862745583057404,
+            "g": 0.49803921580314636,
+            "b": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "semantic/info/tertiary_10",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.10000000149011612,
+            "r": 0.16862745583057404,
+            "g": 0.49803921580314636,
+            "b": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "imagery/neutral-gen-light",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.843137264251709,
+            "g": 0.8509804010391235,
+            "b": 0.8588235378265381
+          }
+        }
+      }
+    },
+    {
+      "name": "gradient/green-start",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.5,
+            "r": 0.11764705926179886,
+            "g": 0.5176470875740051,
+            "b": 0.25882354378700256
+          }
+        }
+      }
+    },
+    {
+      "name": "element/default_05",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.05000000074505806,
+            "r": 0.9803921580314636,
+            "g": 0.9803921580314636,
+            "b": 0.9803921580314636
+          }
+        }
+      }
+    },
+    {
+      "name": "element/active_30",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.30000001192092896,
+            "r": 0.9803921580314636,
+            "g": 0.9803921580314636,
+            "b": 0.9803921580314636
+          }
+        }
+      }
+    },
+    {
+      "name": "element/disabled_03",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.029999999329447746,
+            "r": 0.9803921580314636,
+            "g": 0.9803921580314636,
+            "b": 0.9803921580314636
+          }
+        }
+      }
+    },
+    {
+      "name": "gradient/green-end",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0,
+            "g": 0.9825345277786255,
+            "b": 0.35041460394859314
+          }
+        }
+      }
+    },
+    {
+      "name": "gradient/yellow-start",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.5,
+            "r": 0.9372549057006836,
+            "g": 0.6941176652908325,
+            "b": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "gradient/yellow-end",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.9372549057006836,
+            "g": 0.6941176652908325,
+            "b": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "gradient/red-start",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.5,
+            "r": 0.7021108865737915,
+            "g": 0.005234713200479746,
+            "b": 0.005234713200479746
+          }
+        }
+      }
+    },
+    {
+      "name": "gradient/red-end",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.9825345277786255,
+            "g": 0,
+            "b": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "imagery/neutral-glow",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.843137264251709,
+            "g": 0.8509804010391235,
+            "b": 0.8588235378265381
+          }
+        }
+      }
+    },
+    {
+      "name": "imagery/neutral-content",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.34117648005485535,
+            "g": 0.3490196168422699,
+            "b": 0.3607843220233917
+          }
+        }
+      }
+    },
+    {
+      "name": "imagery/neutral-bg",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0,
+            "g": 0,
+            "b": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "imagery/success-gen-light",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0,
+            "g": 0.9607843160629272,
+            "b": 0.5254902243614197
+          }
+        }
+      }
+    },
+    {
+      "name": "imagery/success-glow",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0,
+            "g": 0.7568627595901489,
+            "b": 0.4156862795352936
+          }
+        }
+      }
+    },
+    {
+      "name": "imagery/success-content",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0,
+            "g": 0.7568627595901489,
+            "b": 0.4156862795352936
+          }
+        }
+      }
+    },
+    {
+      "name": "imagery/success-bg",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.054901961237192154,
+            "g": 0.18431372940540314,
+            "b": 0.125490203499794
+          }
+        }
+      }
+    },
+    {
+      "name": "imagery/info-gen-light",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.545098066329956,
+            "g": 0.7254902124404907,
+            "b": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "imagery/info-glow",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.16862745583057404,
+            "g": 0.49803921580314636,
+            "b": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "imagery/info-content",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.3333333432674408,
+            "g": 0.6000000238418579,
+            "b": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "imagery/info-bg",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.06666667014360428,
+            "g": 0.09019608050584793,
+            "b": 0.20392157137393951
+          }
+        }
+      }
+    },
+    {
+      "name": "imagery/warning-gen-light",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.9019607901573181,
+            "g": 0.9019607901573181,
+            "b": 0.501960813999176
+          }
+        }
+      }
+    },
+    {
+      "name": "imagery/warning-glow",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.9372549057006836,
+            "g": 0.6941176652908325,
+            "b": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "imagery/warning-content",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.9372549057006836,
+            "g": 0.6941176652908325,
+            "b": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "imagery/warning-bg",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.20392157137393951,
+            "g": 0.14509804546833038,
+            "b": 0.06666667014360428
+          }
+        }
+      }
+    },
+    {
+      "name": "imagery/error-gen-light",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.9843137264251709,
+            "g": 0.1725490242242813,
+            "b": 0.21176470816135406
+          }
+        }
+      }
+    },
+    {
+      "name": "imagery/error-glow",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.9843137264251709,
+            "g": 0.1725490242242813,
+            "b": 0.21176470816135406
+          }
+        }
+      }
+    },
+    {
+      "name": "imagery/error-content",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.800000011920929,
+            "g": 0.4745098054409027,
+            "b": 0.5137255191802979
+          }
+        }
+      }
+    },
+    {
+      "name": "imagery/error-bg",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.20392157137393951,
+            "g": 0.06666667014360428,
+            "b": 0.08627451211214066
+          }
+        }
+      }
+    },
+    {
+      "name": "color/black_100",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0,
+            "g": 0,
+            "b": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "color/black_80",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.8,
+            "r": 0,
+            "g": 0,
+            "b": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "color/black_50",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.5,
+            "r": 0,
+            "g": 0,
+            "b": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "color/black_0",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0,
+            "r": 0,
+            "g": 0,
+            "b": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "color/white_100",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 1,
+            "g": 1,
+            "b": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "color/white_80",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.800000011920929,
+            "r": 1,
+            "g": 1,
+            "b": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "color/white_40",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.4000000059604645,
+            "r": 1,
+            "g": 1,
+            "b": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "color/white_30",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.30000001192092896,
+            "r": 1,
+            "g": 1,
+            "b": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "color/white_20",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.20000000298023224,
+            "r": 1,
+            "g": 1,
+            "b": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "color/white_10",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.10000000149011612,
+            "r": 1,
+            "g": 1,
+            "b": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "color/white_0",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0,
+            "r": 1,
+            "g": 1,
+            "b": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "color/blue_50",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.5,
+            "r": 0.16862745583057404,
+            "g": 0.49803921580314636,
+            "b": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "gradient/pink",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.8666666746139526,
+            "g": 0.34117648005485535,
+            "b": 0.5372549295425415
+          }
+        }
+      }
+    },
+    {
+      "name": "gradient/purple",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.47843137383461,
+            "g": 0.1725490242242813,
+            "b": 0.6196078658103943
+          }
+        }
+      }
+    },
+    {
+      "name": "color/white_50",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.5,
+            "r": 1,
+            "g": 1,
+            "b": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "gradient/rose",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.9800000190734863,
+            "g": 0.5690000057220459,
+            "b": 0.6349999904632568
+          }
+        }
+      }
+    },
+    {
+      "name": "gradient/crimson",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.906000018119812,
+            "g": 0.125,
+            "b": 0.24699999392032623
+          }
+        }
+      }
+    },
+    {
+      "name": "gradient/wine",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.4779999852180481,
+            "g": 0.07100000232458115,
+            "b": 0.2199999988079071
+          }
+        }
+      }
+    },
+    {
+      "name": "gradient/wine-deep",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.2329999953508377,
+            "g": 0.026000000536441803,
+            "b": 0.1469999998807907
+          }
+        }
+      }
+    },
+    {
+      "name": "gradient/coral",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 1,
+            "g": 0.4000000059604645,
+            "b": 0.5019999742507935
+          }
+        }
+      }
+    },
+    {
+      "name": "gradient/sparkle-pink",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.968999981880188,
+            "g": 0.5059999823570251,
+            "b": 0.5799999833106995
+          }
+        }
+      }
+    },
+    {
+      "name": "gradient/blue-start",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 0.5,
+            "r": 0.08627451211214066,
+            "g": 0.250980406999588,
+            "b": 0.501960813999176
+          }
+        }
+      }
+    },
+    {
+      "name": "gradient/blue-end",
+      "type": "COLOR",
+      "resolvedValuesByMode": {
+        "1:0": {
+          "resolvedValue": {
+            "a": 1,
+            "r": 0.16862745583057404,
+            "g": 0.49803921580314636,
+            "b": 1
+          }
+        }
+      }
+    }
+  ]
+}

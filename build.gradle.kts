@@ -1,6 +1,7 @@
 plugins {
     kotlin("jvm") version "2.0.0"
     kotlin("plugin.serialization") version "2.0.0"
+    application
 }
 
 group = "org.example"
@@ -26,4 +27,7 @@ tasks.test {
 }
 kotlin {
     jvmToolchain(19)
+}
+application {
+    mainClass.set("org.example.MainKt")
 }

@@ -9,16 +9,23 @@ import org.example.android.parse
 import org.example.ios.generateSwiftPalletFile
 import org.example.ios.generateSwiftPalletFileFlat
 import org.example.ios.generateXcodeColorAsset
+import org.example.ios.swiftColorNames
 import java.io.File
 
 private const val PACKAGE_NAME = "com.flipperdevices.busybar.theme.generated"
 private const val PALLET_NAME = "Color"
 private const val PALLET_FILE = "BSB.json"
 
-fun main() {
-    val parsedModes = parse(File(PALLET_FILE))
+fun main(args: Array<String>) {
+    val palletFile = args.firstOrNull()?.takeUnless { it.startsWith("--") } ?: PALLET_FILE
+    val platform = args.optionValue("--platform")
+    val excludedNames = args.optionValue("--exclude")
+        ?.let { swiftColorNames(preventBadNames(parse(File(it)))) }
+        .orEmpty()
+
+    val parsedModes = parse(File(palletFile))
     val modes = preventBadNames(parsedModes)
-    val lightMode = modes.values.find { it.name == "Dark Theme" }!!
+    val lightMode = modes.values.find { it.name == "Dark Theme" } ?: modes.values.first()
 
     // Output
     val outputDir = File("out")
@@ -65,9 +72,13 @@ fun main() {
 
     generateSwiftPalletFileFlat(
         outputFile = File(iosOutputDir, "${PALLET_NAME}Fat.swift"),
-        modes = modes
+        modes = modes,
+        platform = platform,
+        excludedNames = excludedNames
     )
 }
+
+private fun Array<String>.optionValue(name: String): String? = indexOf(name).takeIf { it >= 0 }?.let { getOrNull(it + 1) }
 
 private fun preventBadNames(modes: Map<String, VariableMode>): Map<String, VariableMode> {
     return modes.mapValues { (_, mode) ->
@@ -90,7 +101,7 @@ private fun filterName(name: String): String {
         }
         .joinToString("And")
     formattedName = formattedName
-        .split(" ", "_", "-")
+        .split(Regex("[^A-Za-z0-9]+"))
         .mapIndexed { index, s ->
             if (index != 0) {
                 s.capitalize()
